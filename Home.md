@@ -1,7 +1,5 @@
-VACCINE TRENDS
-
-
-
+# VACCINE TRENDS
+ 
 
 THE STORY
 • Edward is a 23-year-old college student. He likes to travel all over the 
@@ -10,6 +8,7 @@ start travelling once again but he wanted to be travel to the states which
 have high vaccination rates in an order to be safe as the virus is still there 
 and mutating and he wanted to see in his intended date to travel what 
 would be the vaccination rate of that particular state.
+
 
 
 WEBSITE FEATURES
