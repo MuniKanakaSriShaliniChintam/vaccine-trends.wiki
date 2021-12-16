@@ -65,6 +65,8 @@ These data visualizations are created by using Tableau. The Forecasting data gen
 Loaded and plotted using Line plot.
 
 * We have used the data from the Kaggle data source.
+
+
 https://www.kaggle.com/paultimothymooney/usa-covid19-vaccinations
 
 
