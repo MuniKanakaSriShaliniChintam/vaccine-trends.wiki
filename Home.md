@@ -59,8 +59,7 @@ the forecasting.
 # Forecasting image
 
 
-
-These data visualizations are created by using the Tableau. The Forecasting data generated from the Machine Learning Model is
+These data visualizations are created by using Tableau. The Forecasting data generated from the Machine Learning Model is
 Loaded and plotted using Line plot
 
 
